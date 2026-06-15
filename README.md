@@ -18,6 +18,7 @@ Flower-Classification-ResNet/
 ```bash
 conda create -n flower_classify python=3.10 -y
 conda activate flower_classify
+```
 
 ### 2. 安装依赖包
 
